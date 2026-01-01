@@ -1,0 +1,17 @@
+# Maven
+target/
+*.log
+*.class
+
+# IntelliJ / VS Code
+.idea/
+*.iml
+.vscode/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# H2 Database
+*.mv.db
+*.trace.db
